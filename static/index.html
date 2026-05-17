@@ -309,7 +309,7 @@
     setStatus('🔍 Looking for someone to talk to...');
     document.getElementById('strangerStatus').textContent = 'Searching...';
 
-    ws = new WebSocket('ws://127.0.0.1:8000/ws');
+    ws = new WebSocket('wss://voisa-production.up.railway.app/ws');
 
     ws.onmessage = async (event) => {
       const msg = JSON.parse(event.data);
